@@ -107,9 +107,7 @@ These repositories reflect different stages of my teaching and software developm
 | [belajarpython](https://github.com/rezaervani/belajarpython) | Python programming examples for students. |
 | [SERI-PYTHON](https://github.com/rezaervani/SERI-PYTHON) | PyGame programming tutorial source code. |
 | [latihancpp](https://github.com/rezaervani/latihancpp) | C++ exercises and algorithm examples. |
-| [microbit](https://github.com/rezaervani/microbit) | Embedded programming and LED matrix experiments. |
-| [kalender-hijriyah](https://github.com/rezaervani/kalender-hijriyah) | Python-based Hijri calendar computation and learning material. |
-| [ayongajitiaphari](https://github.com/rezaervani/ayongajitiaphari) & [webanth](https://github.com/rezaervani/webanth) | Earlier Android and web software for the Ayo Ngaji Tiap Hari community. |
+
 
 [Explore all public repositories](https://github.com/rezaervani?tab=repositories)
 
